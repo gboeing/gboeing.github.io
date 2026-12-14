@@ -17,6 +17,9 @@ better server error handling to keep backing off and retrying so you can
 let it run in the background to complete the job. I hope all this keeps OSMnx
 and your analytics workflows sustainable into the future!
 
+![Los Angeles street network visualized with OSMnx, with streets shown in cyan
+and magenta on a dark background.][2]
+
 If you haven't used it before, OSMnx is a Python package to easily download,
 model, analyze, and visualize street networks and other geospatial features
 from OpenStreetMap. You can download and model walking, driving, or biking
@@ -29,3 +32,4 @@ For more, check out the OSMnx [documentation][1].
 
 <!-- markdownlint-disable MD013 -->
 [1]: https://osmnx.readthedocs.io/
+[2]: {{ "/files/img/los-angeles-street-network-osmnx.jpg" | relative_url }}
