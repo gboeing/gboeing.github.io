@@ -9,7 +9,7 @@ gem "minima", github: "jekyll/minima", ref: "4de3223"
 
 # pin jekyll plugins to minor versions with min patch versions
 group :jekyll_plugins do
-  gem "jekyll-feed", "~> 0.17.0"
-  gem "jekyll-seo-tag", "~> 2.9.0"
+  gem "jekyll-feed", "~> 0.18.0"
+  gem "jekyll-seo-tag", "~> 2.9.1"
   gem "jekyll-sitemap", "~> 1.4.0"
 end
