@@ -37,7 +37,7 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Install uv
-        uses: astral-sh/setup-uv@v7
+        uses: astral-sh/setup-uv@v10.4.2
 
       - name: Run pre-commit checks
         run: uvx prek run --all-files
@@ -45,7 +45,7 @@ jobs:
           SKIP: no-commit-to-branch
 
       - name: Setup Ruby
-        uses: ruby/setup-ruby@v1.320.0
+        uses: ruby/setup-ruby@v1.353.0
         with:
           ruby-version: .ruby-version
           bundler-cache: true
